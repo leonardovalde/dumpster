@@ -54,14 +54,14 @@ Hoy eso se resuelve copiando comandos desde una nota o Stack Overflow. `dumpster
 
 ### MVP (v0.1)
 
-- [ ] Conexiones a PostgreSQL y MySQL/MariaDB.
-- [ ] Contextos guardados (estilo `kubeconfig`), en `~/.config/dumpster/config.yaml`.
-- [ ] Navegación: contextos → bases de datos → tablas.
-- [ ] Selección múltiple de tablas con `space`, seleccionar todo con `a`.
-- [ ] Filtro rápido con `/`.
-- [ ] Opciones de dump: solo esquema, solo datos o ambos; compresión gzip.
-- [ ] Dump con barra de progreso y log en vivo.
-- [ ] Mostrar el comando equivalente generado (para aprender y reutilizar en scripts).
+- [x] Conexiones a PostgreSQL y MySQL/MariaDB.
+- [x] Contextos guardados (estilo `kubeconfig`), en `~/.config/dumpster/config.yaml`.
+- [x] Navegación: contextos → bases de datos → tablas.
+- [x] Selección múltiple de tablas con `space`, seleccionar todo con `a`.
+- [x] Filtro rápido con `/`.
+- [x] Opciones de dump: solo esquema, solo datos o ambos; compresión gzip.
+- [x] Dump con barra de progreso y log en vivo.
+- [x] Mostrar el comando equivalente generado (para aprender y reutilizar en scripts).
 
 ### Próximas versiones
 
@@ -136,14 +136,33 @@ output_dir: ~/dumps
 
 ---
 
-## Instalación (planificada)
+## Instalación
+
+### Binarios precompilados (GitHub Releases)
+
+Descarga el archivo correspondiente a macOS, Linux o Windows desde la página de [Releases](https://github.com/leonardovalde/dumpster/releases), descomprime `dumpster` y muévelo a una carpeta en tu `PATH`.
+
+### Go install
 
 ```bash
 go install github.com/leonardovalde/dumpster/cmd/dumpster@latest
 ```
 
+### Homebrew (planificada)
+
 ```bash
 brew install leonardovalde/tap/dumpster
+```
+
+### Inicio rápido
+
+```bash
+# Prueba la TUI de inmediato con datos de ejemplo (sin base de datos)
+dumpster --demo
+
+# Crea ~/.config/dumpster/config.yaml y conecta tus bases de datos
+dumpster init
+dumpster
 ```
 
 Requisitos: `mysqldump` y/o `pg_dump` disponibles en tu `PATH`.

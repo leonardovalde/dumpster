@@ -54,14 +54,14 @@ Today that gets solved by copying commands from a note or Stack Overflow. `dumps
 
 ### MVP (v0.1)
 
-- [ ] Connections to PostgreSQL and MySQL/MariaDB.
-- [ ] Saved contexts (like `kubeconfig`), in `~/.config/dumpster/config.yaml`.
-- [ ] Navigation: contexts → databases → tables.
-- [ ] Multi-select tables with `space`, select all with `a`.
-- [ ] Quick filter with `/`.
-- [ ] Dump options: schema only, data only, or both; gzip compression.
-- [ ] Dump with progress bar and live log.
-- [ ] Show the equivalent generated command (to learn from and reuse in scripts).
+- [x] Connections to PostgreSQL and MySQL/MariaDB.
+- [x] Saved contexts (like `kubeconfig`), in `~/.config/dumpster/config.yaml`.
+- [x] Navigation: contexts → databases → tables.
+- [x] Multi-select tables with `space`, select all with `a`.
+- [x] Quick filter with `/`.
+- [x] Dump options: schema only, data only, or both; gzip compression.
+- [x] Dump with progress bar and live log.
+- [x] Show the equivalent generated command (to learn from and reuse in scripts).
 
 ### Next versions
 
@@ -136,14 +136,33 @@ output_dir: ~/dumps
 
 ---
 
-## Installation (planned)
+## Installation
+
+### Prebuilt binaries (GitHub Releases)
+
+Download the latest archive for macOS, Linux, or Windows from the [Releases](https://github.com/leonardovalde/dumpster/releases) page, extract `dumpster`, and move it into your `PATH`.
+
+### Go install
 
 ```bash
 go install github.com/leonardovalde/dumpster/cmd/dumpster@latest
 ```
 
+### Homebrew (planned)
+
 ```bash
 brew install leonardovalde/tap/dumpster
+```
+
+### Quick start
+
+```bash
+# Try the TUI right away with sample data (no database required)
+dumpster --demo
+
+# Create ~/.config/dumpster/config.yaml and start dumping real databases
+dumpster init
+dumpster
 ```
 
 Requirements: `mysqldump` and/or `pg_dump` available in your `PATH`.

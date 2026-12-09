@@ -1,6 +1,7 @@
 # Binaries
 /dumpster
 /bin/
+/dist/
 *.exe
 *.exe~
 *.dll
