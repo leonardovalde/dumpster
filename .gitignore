@@ -1,0 +1,30 @@
+# Binaries
+/dumpster
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test artifacts
+*.test
+*.out
+coverage.txt
+
+# Database dumps & credentials
+*.sql
+*.sql.gz
+*.dump
+*.dump.gz
+*.bak
+dumps/
+.env
+.env.*
+config.local.yaml
+
+# OS & editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
