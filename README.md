@@ -8,6 +8,8 @@
 
 > Una interfaz de terminal (TUI) estilo **K9s** para hacer y restaurar dumps de bases de datos sin memorizar flags.
 
+![Demo de dumpster](docs/demo.gif)
+
 `dumpster` te permite conectarte a una base de datos, explorar sus bases y tablas, elegir con el teclado qué quieres respaldar, revisar el comando exacto que se va a ejecutar y correr el dump con barra de progreso y log en vivo, todo desde la terminal. Por debajo utiliza las herramientas oficiales de cada motor (`mysqldump`, `pg_dump`, `mysql`, `psql`, `pg_restore`), por lo que el resultado es un dump estándar que puedes restaurar en cualquier lugar.
 
 **Motores soportados:** PostgreSQL y MySQL / MariaDB (más un modo `--demo` integrado para probar la TUI sin base de datos).

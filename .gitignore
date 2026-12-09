@@ -2,6 +2,7 @@
 /dumpster
 /bin/
 /dist/
+docs/demo.mp4
 *.exe
 *.exe~
 *.dll
